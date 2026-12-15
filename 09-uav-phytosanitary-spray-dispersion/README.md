@@ -5,6 +5,12 @@
 **Date:** June 2026  
 **Authors:** Nieves Castellanos Arnáez, Julio Gómez San Juan and Samuel Laguna Kalínina
 
+## Visual overview
+
+![Conceptual schematic of UAV rotor downwash and phytosanitary spray dispersion](images/uav-downwash-spray-schematic.svg)
+
+The schematic is an explanatory illustration of the reported CFD set-up, not a screenshot of the solver results.
+
 ## Overview
 
 This project investigates the dispersion of phytosanitary spray released beneath an agricultural UAV, focusing on the interaction between rotor-induced downwash and the trajectories and breakup of liquid droplets.
@@ -57,6 +63,10 @@ The mesh study compares the Sauter Mean Diameter (SMD) and maximum radial spray 
 | Fine | 2,627,232 | 47.3 | 1.82 |
 
 The reported difference between the medium and fine meshes is 1.6%, supporting the selection of the medium mesh as a compromise between accuracy and computational cost.
+
+## Mesh sensitivity results
+
+![Mesh sensitivity study: SMD and radial dispersion](images/mesh-sensitivity.svg)
 
 ## Main results
 
