@@ -16,9 +16,11 @@ CFD projects from my MSc in Computational Fluid Dynamics (Universitat Politècni
 | 06 | [Cavitation in a throttle nozzle](https://github.com/nievesnca29/cfd-projects/blob/main/06-nozzle-cavitation-schnerr-sauer) | Schnerr-Sauer cavitation model, parameter tuning | STAR-CCM+ |
 | 07 | [VOF tank filling with AMR](https://github.com/nievesnca29/cfd-projects/blob/main/07-vof-tank-filling-amr) | Interface capturing, mesh and time-step sensitivity | STAR-CCM+ |
 | 08 | [Vehicle overtaking: 3D quasi-steady vs 2D overset](https://github.com/nievesnca29/cfd-projects/blob/main/08-vehicle-overtaking-3d-vs-2d-overset) | External aerodynamics, overset mesh, grid convergence (GCI) | STAR-CCM+ |
+| 09 | [UAV phytosanitary spray dispersion](https://github.com/nievesnca29/cfd-projects/tree/main/09-uav-phytosanitary-spray-dispersion) | Rotor downwash, Eulerian–Lagrangian spray, secondary breakup | STAR-CCM+ |
 
 ## Notes
 
-- Projects 02 and 04 to 08 were developed in teams. Collaborators are named in each project README.
+- Projects 02 and 04 to 09 were developed in teams. Collaborators are named in each project README.
 - Geometry files provided by the course (compressor and turboprop CAD) are **not** included.
 - Project 03 includes a baseline OpenFOAM case. See its README for how it differs from the final case used in the report.
+- Project 09 currently includes the project README; the original report and native simulation files are not yet uploaded.
